@@ -20,7 +20,7 @@ const year = new Date().getFullYear()
     class="mx-auto flex max-w-[var(--container-grid)] items-center justify-between px-5 py-3 md:py-4"
     aria-label="Main navigation"
   >
-    <a href="/" class="logo-link">
+    <a href={import.meta.env.BASE_URL} class="logo-link">
       <span class="logo-first">{logoFirst}</span>
       <span class="logo-sep"> · </span>
       <span class="logo-last">{logoLast}</span>
@@ -64,7 +64,7 @@ const year = new Date().getFullYear()
       class="mx-auto flex max-w-[var(--container-grid)] items-center justify-between w-full"
       aria-label="Menu close"
     >
-      <a href="/" class="logo-link">
+      <a href={import.meta.env.BASE_URL} class="logo-link">
         <span class="logo-first">{logoFirst}</span>
         <span class="logo-sep"> · </span>
         <span class="logo-last">{logoLast}</span>

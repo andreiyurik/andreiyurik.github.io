@@ -14,7 +14,7 @@ export interface Profile {
 export const profile: Profile = {
   name: 'Andrey Yurik',
   bio: 'Ruby on Rails engineer with a background in industrial automation. Building reliable backend software. Learning Rust.',
-  avatar: '/avatar.jpg',
+  avatar: `${import.meta.env.BASE_URL}avatar.jpg`,
   location: '',
   social: {
     github: 'https://github.com/yurik2718',

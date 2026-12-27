@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 import sitemap from '@astrojs/sitemap'
 
 export default defineConfig({
-  site: 'https://yurik2718.github.io',
+  site: 'https://andreiyurik.github.io',
+  base: '/personal/',
   integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
