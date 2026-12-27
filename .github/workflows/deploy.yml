@@ -42,7 +42,7 @@ jobs:
       - name: Place game at the root and the personal site in /personal
         run: |
           mkdir -p _site
-          cp -r game/index.html game/styles.css game/fonts.css game/fonts game/src _site/
+          cp -r game/index.html game/styles.css game/fonts.css game/fonts game/sounds game/src game/preview.jpg _site/
           cp -r dist _site/personal
           mv _site/personal/404.html _site/personal/robots.txt _site/
 
